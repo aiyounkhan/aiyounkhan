@@ -1,16 +1,17 @@
 ## Hi there 👋
+I'm an AI/ML Engineer specialising in Natural Language Processing and Large Language Models, currently completing my MSc in Artificial Intelligence at the University of Surrey (graduating May 2026).
 
-<!--
-**aiyounkhan/aiyounkhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My dissertation project, SonicSpaces, sits at the intersection of spatial audio and AI — I'm building a software-based auralisation system to support echolocation training, under the supervision of Prof. Philip Jackson at CVSSP.
 
-Here are some ideas to get you started:
+I'm passionate about building AI systems that are not just technically sound, but genuinely useful — from fine-tuning LLMs on low-resource settings to designing intelligent pipelines that handle real-world language complexity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## Technial Skills
+- **Languages:** Python, MATLAB, JavaScript, SQL.
+- **Tools & Platforms:** Git Gradio Jupyter VS Code Linux.
+
+---
+## A Bit About Me
+- Loves to draw and listen to music 🎵🎨.
+- Loves anime 📺.
+- A dog person 🐶.
